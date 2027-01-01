@@ -1,32 +1,49 @@
-# Sicheng Zuo
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Sicheng%20Zuo&fontSize=42&fontColor=ffffff&desc=Knowledge%20Graphs%20%C2%B7%20Applied%20AI%20%C2%B7%20Enterprise%20AI&descSize=16&descAlignY=62" alt="Sicheng Zuo" />
+</p>
 
-**AI Solutions & Workflow Automation** · [LinkedIn](https://www.linkedin.com/in/sicheng-zuo-ab960a348/)
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=2C7FB8&center=true&vCenter=true&width=640&lines=Building+governed+enterprise+AI;LLMs+extract%2C+deterministic+rules+judge;Knowledge+Graph+%C2%B7+RDF+%2F+OWL+%2F+SHACL" alt="Typing intro" />
+</p>
 
-I build workflows that connect Python services, APIs and the tools people already use. My master's research explores a related question for AI systems: when the evidence is uncertain, what should the model check next?
+I'm a master's student in Electrical Engineering & Information Technology at **KIT** (graduating Sep 2027) and a working student at **SAP**, where I work on enterprise knowledge graphs. Before that I was an AI Product Manager in traditional ML. My thesis research looks at multimodal agents under uncertainty: when the evidence conflicts, what should the model verify next?
+
+I'm interested in roles in **AI Engineering, Applied AI, Generative AI, Knowledge Graph Engineering** and technical AI Product Management in Germany from early 2027.
+
+[LinkedIn](https://www.linkedin.com/in/sicheng-zuo) · Walldorf / Karlsruhe, Germany
+
+## Currently building
+
+- **[battery-dpp-gap-auditor](https://github.com/owlandauk/battery-dpp-gap-auditor)** — Turns messy supplier PDFs and spreadsheets into an auditable EU Battery Passport draft (JSON-LD + SHACL) and flags missing or conflicting values, ahead of the Feb 2027 mandate.
+- **[kg-inference-leakage-tester](https://github.com/owlandauk/kg-inference-leakage-tester)** — Tests whether permitted knowledge-graph facts can reveal restricted information through inference or GraphRAG queries. ACL passed; inference leaked.
+- **[memory-governance-bench](https://github.com/owlandauk/memory-governance-bench)** — Benchmarks agent memory on policy changes, conflicts, deletion, access control and poisoning resistance — the things recall benchmarks don't measure.
 
 ## Selected work
 
-### [Automating listing alerts](https://github.com/owlandauk/berlin-housing-monitor)
+- **[Multi-agent MLLM geolocation](https://github.com/owlandauk/Multi-agent-MLLM-geolocation)** — Master's thesis pipeline that weighs conflicting visual evidence from multimodal models and selects the next clue to verify; evaluated on YFCC4K.
+- **[Berlin housing monitor](https://github.com/owlandauk/berlin-housing-monitor)** — Dockerized Python + n8n workflow that tracks Berlin listings, records them in Google Sheets and sends email alerts.
+- **[Knowledge Graph of FIZ](https://github.com/owlandauk/Knowledge-Graph-of-FIZ)** — Hands-on RDF/SPARQL exercises and queries from the FIZ Karlsruhe knowledge graph course.
 
-Checking multiple listings by hand makes it easy to miss updates. I built a scheduled n8n workflow that collects Berlin housing listings with Python, records them in Google Sheets and sends email alerts for new listings.
+## Tech stack
 
-The JavaScript step converts scraper output into one record per listing, with a price, location, source link and timestamp. The same pattern applies to monitoring supplier updates or routing new leads.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,docker,git,github,postgres,flask&theme=dark" alt="Tech stack" />
+</p>
 
-[Python scraper](https://github.com/owlandauk/berlin-housing-monitor/blob/main/scripts/run_spider.py) · [n8n transformation](https://github.com/owlandauk/berlin-housing-monitor/blob/main/transform_data.js) · [Docker setup](https://github.com/owlandauk/berlin-housing-monitor/blob/main/docker-compose.yml)
+<p align="center">
+  RDF · OWL · SPARQL · SHACL · Ontology Engineering · GraphRAG · MCP · n8n · REST APIs
+</p>
 
-### [Choosing what an AI agent should verify next](https://github.com/owlandauk/Multi-agent-MLLM-geolocation)
+## GitHub activity
 
-For my master's thesis, I extended GeoBayes to locate images using multimodal models. The pipeline estimates how consistently a model scores each visual clue, combines conflicting evidence and selects the next verification step. I evaluate predictions on YFCC4K by measuring how often they fall within different distances of the true location.
+<p align="center">
+  <img src="https://github.com/owlandauk/owlandauk/blob/main/github-metrics.svg" alt="GitHub metrics" />
+</p>
 
-[Agent pipeline](https://github.com/owlandauk/Multi-agent-MLLM-geolocation/blob/main/geo_pipeline/pipeline.py) · [Evaluation](https://github.com/owlandauk/Multi-agent-MLLM-geolocation/blob/main/geo_pipeline/evaluate.py) · [Scoring tests](https://github.com/owlandauk/Multi-agent-MLLM-geolocation/blob/main/tests/test_sl_support_scores.py)
-
-### [Making an external API easier to use](https://github.com/owlandauk/REST_API_BERLIN_WEATHER)
-
-I built a Flask endpoint that returns hourly Berlin temperatures as JSON. It caches Open-Meteo responses for one hour and retries failed requests up to five times with backoff.
-
-[Flask endpoint and retry logic](https://github.com/owlandauk/REST_API_BERLIN_WEATHER/blob/main/app.py)
-
-## More work
-
-- [Data integration with pandas](https://github.com/owlandauk/Datacamp-Data-engineering-certification/blob/main/merge_all_data.py) — Clean and merge four CSV sources into a single dataset.
-- [Sensor forecast dashboard](https://github.com/owlandauk/Cloud-based-Environmental-Monitoring-) — Compare six-hour forecasts with historical Home Assistant readings.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/owlandauk/owlandauk/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/owlandauk/owlandauk/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/owlandauk/owlandauk/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
