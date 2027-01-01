@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Sicheng%20Zuo&fontSize=42&fontColor=ffffff&desc=Knowledge%20Graphs%20%C2%B7%20Applied%20AI%20%C2%B7%20Enterprise%20AI&descSize=16&descAlignY=62" alt="Sicheng Zuo" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Sicheng%20Zuo&fontSize=42&fontAlignY=33&fontColor=ffffff&desc=Knowledge%20Graphs%20%C2%B7%20Applied%20AI%20%C2%B7%20Enterprise%20AI&descSize=16&descAlignY=55" alt="Sicheng Zuo" />
 </p>
 
 <p align="center">
